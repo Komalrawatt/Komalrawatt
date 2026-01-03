@@ -6,19 +6,25 @@
   
 
 <!-- GIF -->
-<img align="right" height="300" width="500" src="
- " />
+
+
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" width="100%"/>
+</p>
+
+
+
 
 <!-- Languages and Tools Section -->
-<h3 align="left"><font size="+2" face="Verdana">Languages and Tools:</font></h3>
-
+<h1><img src = "https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width='50'/>&nbsp; Languages and Tools</h1>
 
 - I develop various Web Projects using MERN Technology.
 - I’m looking to collaborate on **Web based Projects**
 
 
 
-#### Programming Language Stack
+<h1><img src = "https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width='50'/>&nbsp;Programming Languages</h1>
 
 <table align="center">
   <tr>
@@ -47,8 +53,6 @@
   </tr>
 </table>
 
-
-#### MERN Stack
 <h1><img src = "https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width='50'/>&nbsp;Technologies that I know</h1>
 
 <br>
