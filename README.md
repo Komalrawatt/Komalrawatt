@@ -1,6 +1,15 @@
 <!-- Header Section -->
-<h1 align="center"><font face="Arial">Hi 👋, I'm Komal Rawat <a href="https://www.youtube.com/@cloudchamp/">komalrawatt</a></font></h1>
-<h3 align="center"><font face="Arial"><a href="https://www.linkedin.com/in/nasiullha-chaudhari/" target="_blank" rel="noreferrer">Komal</a> is a passionate Web Developer with strong foundation in Reactjs, Express.js, Node.js and MongoDB.</font></h3>
+<h1 align="center"><font face="Arial">Hi 👋, I'm Komal Rawat <a href="https://github.com/Komalrawatt">komalrawatt</a></font></h1>
+<h3 align="center">
+  <font face="Arial">
+    <a href="https://www.linkedin.com/in/komal-rawat-a60631245/" target="_blank" rel="noreferrer">
+      Komal
+    </a>
+    is a passionate Web Developer with a strong foundation in React.js, Express.js, Node.js, and MongoDB, building scalable, user-friendly applications and continuously learning modern web technologies.
+    <br />
+   
+  </font>
+</h3>
 
 
   
@@ -76,4 +85,4 @@
 
 - 💬 Ask me about **web Dev**
 - 📫 How to reach me **[komal.rawatx@gmail.com](mailto:komal.rawarx@gmail.com)**
-- ⚡ Achivement **honoured with Dean Merit Certificate & Trophy**
+- 🏆⚡ Achievement: **Honoured with Dean’s Merit Certificate & Trophy**
